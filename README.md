@@ -38,7 +38,7 @@ API:  TheMealDB
 
 Clone the repository:
 
-git clone https://github.com/Ruturaj02/Recipe-finder.git
+git clone https://github.com/sapregeeta/Recipe-finder.git
 
 
 Open index.html in your browser
